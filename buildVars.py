@@ -30,7 +30,7 @@ L / Shift+L: Lists
 I / Shift+I: List items
 Elements List dialog (NVDA+F7) to inspect and jump to structural elements."""),
 	# version
-	addon_version="20260824.0.0",
+	addon_version="20260825.0.0",
 	# Brief changelog for this version
 	# Translators: what's new content for the add-on version to be shown in the add-on store
 	addon_changelog=_("""Added initial support for virtual buffer, quick navigation keys (H, K, Q, L, I) and Elements list dialog (NVDA+F7)"""),
