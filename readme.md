@@ -16,7 +16,9 @@ You must set the view mode to Syntax for the browse mode commands to work proper
 2. Go to the menu bar: View > Markdown.
 3. Select and check Syntax.
 
-> Note: Browse mode elements cannot be parsed or navigated if Notepad remains in formatted view or standard raw text view.
+### Important
+
+With modern builds of Windows 11 Notepad, browse mode elements cannot be parsed or navigated if Notepad remains in formatted view or standard raw text view.
 
 ## Features & Navigation Shortcuts
 

@@ -3,10 +3,10 @@
 # This file is covered by the GNU General Public License.
 # See the file COPYING for more details.
 
-"""NVDA appModule providing virtual buffer / browse mode support for Notepad.
+"""Browse mode implementation for modern Notepad document controls (RichEditD2DPT class).
 
-This module implements quick navigation, elements list dialogs, and text pattern
-search capabilities specifically tailored for modern Windows Notepad (UIA).
+Provides virtual buffer support, quick navigation, and structural inspection
+specifically tailored for modern Windows 11 Notepad controls.
 """
 
 from __future__ import annotations

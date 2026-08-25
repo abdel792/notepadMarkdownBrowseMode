@@ -3,26 +3,26 @@
 # This file is covered by the GNU General Public License.
 # See the file COPYING for more details.
 
-"""NVDA appModule providing virtual buffer / browse mode support for Notepad.
+"""NVDA appModule providing virtual buffer / browse mode support for Microsoft Notepad.
 
-This module implements quick navigation, elements list dialogs, and text pattern
-search capabilities specifically tailored for modern Windows Notepad (UIA).
+Integrates quick navigation, elements list dialogs, and text pattern search capabilities
+for both legacy (IAccessible) and modern (UI Automation) Notepad controls.
 """
 
 from __future__ import annotations
 import appModuleHandler
 import NVDAObjects
-from .notepadDocumentIAccessible import NotepadDocumentIAccessible
-from .notepadDocumentUIA import NotepadDocumentUIA
+from .documentIAccessible import NotepadDocumentIAccessible
+from .documentUIA import NotepadDocumentUIA
 
 
 class AppModule(appModuleHandler.AppModule):
-	"""AppModule entry point targeting modern Windows Notepad windows."""
+	"""AppModule entry point managing browse mode integration for Microsoft Notepad."""
 
 	def chooseNVDAObjectOverlayClasses(
 		self, obj: NVDAObjects.NVDAObject, clsList: list[type]
 	) -> None:
-		"""Inject NotepadDocument behavior class for RichEdit or Scintilla document controls.
+		"""Inject NotepadDocument behavior class for legacy (Edit) and modern (RichEditD2DPT) Notepad controls."""
 
 		@param obj: Target NVDAObject instance.
 		@param clsList: List of candidate class overlays.

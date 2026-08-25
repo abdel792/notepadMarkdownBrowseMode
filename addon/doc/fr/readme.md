@@ -16,7 +16,9 @@ Vous devez régler le mode d'affichage sur Syntaxe pour que les commandes du mod
 2. Allez dans la barre de menus : Affichage > Markdown.
 3. Sélectionnez et cochez Syntaxe.
 
-> Remarque : Les éléments du mode navigation ne peuvent pas être analysés ni parcourus si le Bloc-notes reste en affichage formaté ou en affichage texte brut standard.
+### Important
+
+Avec la version moderne du Bloc-notes de Windows 11, les éléments du mode navigation ne peuvent pas être analysés ni parcourus si le Bloc-notes reste en affichage formaté ou en affichage texte brut standard.
 
 ## Fonctionnalités et raccourcis de navigation
 
