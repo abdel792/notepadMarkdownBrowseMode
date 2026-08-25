@@ -22,7 +22,7 @@ class AppModule(appModuleHandler.AppModule):
 	def chooseNVDAObjectOverlayClasses(
 		self, obj: NVDAObjects.NVDAObject, clsList: list[type]
 	) -> None:
-		"""Inject NotepadDocument behavior class for legacy (Edit) and modern (RichEditD2DPT) Notepad controls."""
+		"""Inject NotepadDocument behavior class for legacy (Edit) and modern (RichEditD2DPT) Notepad controls.
 
 		@param obj: Target NVDAObject instance.
 		@param clsList: List of candidate class overlays.
