@@ -12,7 +12,7 @@ specifically tailored for legacy Windows Notepad controls.
 from __future__ import annotations
 import addonHandler
 from collections.abc import Generator
-from .skipTranslation import translate
+from builtins import _ as translate
 import re
 from typing import Any, ClassVar
 import browseMode
