@@ -12,7 +12,7 @@ specifically tailored for modern Windows 11 Notepad controls.
 from __future__ import annotations
 import addonHandler
 from collections.abc import Generator
-from builtins import _ as translate
+from builtins import _ as translate  # type: ignore[attr-defined]
 import re
 from typing import Any, ClassVar
 import browseMode
