@@ -1,0 +1,281 @@
+<?xml version="1.0"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
+<file id="readme.md" original="https://raw.githubusercontent.com/abdel792/notepadMarkdownBrowseMode/07f524bce1fb9ff0050c4ec0986088408fe4c923/readme.md">
+<skeleton>
+# $(ID:b835631c-5463-4fcf-8b48-25dde5c8fab5)
+
+$(ID:a2e70c5e-4f0b-4e3d-bd7e-54e068179ebe)
+
+## $(ID:98524f8b-978c-4727-ae8f-7625b4eb7a50)
+
+* $(ID:73b97659-0c96-4e94-9020-11a8672a6a3f)
+* $(ID:062e46ca-0e59-4550-b363-55daf5682886)
+
+## $(ID:2ab3d6f3-a5fe-44f6-9023-474c976a5cd7)
+
+$(ID:6fcf7553-725e-4132-9824-724a1cf019ea)
+$(ID:f7fe550c-6d9b-4b6a-b62b-da5d7ac1a6e2)
+
+1. $(ID:a69490a4-a8c2-48ef-894e-6d4bd99a0aaa)
+2. $(ID:3b1a43a7-4339-4142-9cd8-003e7dc04093)
+3. $(ID:a1f49643-a5ed-4875-aee6-2964a174b714)
+
+### $(ID:3300e920-9989-4d85-aa8e-86c8bccaa53e)
+
+$(ID:ae250e55-3bc7-487d-9de6-bbbbe98c43aa)
+
+## $(ID:7d5d59b3-8842-4020-a5ea-c4fc830f5d51)
+
+$(ID:37277656-6875-424c-8c10-322aef10db74)
+
+* $(ID:ce6087b9-9e8a-4ab0-b596-d3d83a36b737)
+* $(ID:8112f9c7-07e6-4fa5-b440-981e1b138a28)
+* $(ID:b6d22513-bc79-41e5-81c3-450273ec385d)
+* $(ID:7633b040-845c-49b9-9c31-b5b310d1aa05)
+* $(ID:6ec79cc9-7832-4b46-9521-cfd3078e29e3)
+* $(ID:e59b2f2a-bb81-454c-868e-188dc9248a8d)
+
+### $(ID:9d928386-7792-42d4-b7c0-44add59c46c6)
+
+$(ID:65fea965-2b3e-499b-b12d-0c21a942d3ab)
+$(ID:161b9e38-3cfa-400b-af7b-56f12ccb6714)
+$(ID:b0c4d32e-9685-4056-9b0b-753e92af056c)
+$(ID:78d2c8f8-a9b2-4a07-b6c1-6c4dc63a6400)
+$(ID:7ff08d56-ff45-44a9-9e25-feee564449a9)
+
+</skeleton>
+<unit id="b835631c-5463-4fcf-8b48-25dde5c8fab5">
+<notes>
+<note appliesTo="source">line: 2</note>
+<note appliesTo="source">prefix: # </note>
+</notes>
+<segment>
+<source>Notepad Markdown Browse Mode</source>
+</segment>
+</unit>
+<unit id="a2e70c5e-4f0b-4e3d-bd7e-54e068179ebe">
+<notes>
+<note appliesTo="source">line: 4</note>
+</notes>
+<segment>
+<source>An add-on for the NVDA screen reader that enables standard browse mode (virtual buffer) and quick navigation within Markdown documents edited in Microsoft Notepad.</source>
+</segment>
+</unit>
+<unit id="98524f8b-978c-4727-ae8f-7625b4eb7a50">
+<notes>
+<note appliesTo="source">line: 6</note>
+<note appliesTo="source">prefix: ## </note>
+</notes>
+<segment>
+<source>Compatibility</source>
+</segment>
+</unit>
+<unit id="73b97659-0c96-4e94-9020-11a8672a6a3f">
+<notes>
+<note appliesTo="source">line: 8</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>NVDA Version: 2019.3 and beyond</source>
+</segment>
+</unit>
+<unit id="062e46ca-0e59-4550-b363-55daf5682886">
+<notes>
+<note appliesTo="source">line: 9</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>Windows Notepad: Compatible with both legacy versions (using the `Edit` control class) and modern Windows 11 releases (using the `RichEditD2DPT` control class).</source>
+</segment>
+</unit>
+<unit id="2ab3d6f3-a5fe-44f6-9023-474c976a5cd7">
+<notes>
+<note appliesTo="source">line: 11</note>
+<note appliesTo="source">prefix: ## </note>
+</notes>
+<segment>
+<source>Prerequisite for Modern Notepad (Windows 11)</source>
+</segment>
+</unit>
+<unit id="6fcf7553-725e-4132-9824-724a1cf019ea">
+<notes>
+<note appliesTo="source">line: 13</note>
+</notes>
+<segment>
+<source>For users running recent builds of Windows 11 Notepad with native Markdown support:</source>
+</segment>
+</unit>
+<unit id="f7fe550c-6d9b-4b6a-b62b-da5d7ac1a6e2">
+<notes>
+<note appliesTo="source">line: 14</note>
+</notes>
+<segment>
+<source>You must set the view mode to Syntax for the browse mode commands to work properly.</source>
+</segment>
+</unit>
+<unit id="a69490a4-a8c2-48ef-894e-6d4bd99a0aaa">
+<notes>
+<note appliesTo="source">line: 16</note>
+<note appliesTo="source">prefix: 1. </note>
+</notes>
+<segment>
+<source>Open a document with a .md extension (the Markdown menu option only appears when a `.md` file is open).</source>
+</segment>
+</unit>
+<unit id="3b1a43a7-4339-4142-9cd8-003e7dc04093">
+<notes>
+<note appliesTo="source">line: 17</note>
+<note appliesTo="source">prefix: 2. </note>
+</notes>
+<segment>
+<source>Go to the menu bar: View &gt; Markdown.</source>
+</segment>
+</unit>
+<unit id="a1f49643-a5ed-4875-aee6-2964a174b714">
+<notes>
+<note appliesTo="source">line: 18</note>
+<note appliesTo="source">prefix: 3. </note>
+</notes>
+<segment>
+<source>Select and check Syntax.</source>
+</segment>
+</unit>
+<unit id="3300e920-9989-4d85-aa8e-86c8bccaa53e">
+<notes>
+<note appliesTo="source">line: 20</note>
+<note appliesTo="source">prefix: ### </note>
+</notes>
+<segment>
+<source>Important</source>
+</segment>
+</unit>
+<unit id="ae250e55-3bc7-487d-9de6-bbbbe98c43aa">
+<notes>
+<note appliesTo="source">line: 22</note>
+</notes>
+<segment>
+<source>With modern builds of Windows 11 Notepad, browse mode elements cannot be parsed or navigated if Notepad remains in formatted view or standard raw text view.</source>
+</segment>
+</unit>
+<unit id="7d5d59b3-8842-4020-a5ea-c4fc830f5d51">
+<notes>
+<note appliesTo="source">line: 24</note>
+<note appliesTo="source">prefix: ## </note>
+</notes>
+<segment>
+<source>Features &amp; Navigation Shortcuts</source>
+</segment>
+</unit>
+<unit id="37277656-6875-424c-8c10-322aef10db74">
+<notes>
+<note appliesTo="source">line: 26</note>
+</notes>
+<segment>
+<source>When browse mode is enabled, you can interact with the document using single-key quick navigation:</source>
+</segment>
+</unit>
+<unit id="ce6087b9-9e8a-4ab0-b596-d3d83a36b737">
+<notes>
+<note appliesTo="source">line: 28</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>H / Shift+H | Move to next / previous heading (any level);</source>
+</segment>
+</unit>
+<unit id="8112f9c7-07e6-4fa5-b440-981e1b138a28">
+<notes>
+<note appliesTo="source">line: 29</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>1 to 6 / Shift+1 to 6 | Move to next / previous heading at specified level (1 through 6);</source>
+</segment>
+</unit>
+<unit id="b6d22513-bc79-41e5-81c3-450273ec385d">
+<notes>
+<note appliesTo="source">line: 30</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>K / Shift+K | Move to next / previous link;</source>
+</segment>
+</unit>
+<unit id="7633b040-845c-49b9-9c31-b5b310d1aa05">
+<notes>
+<note appliesTo="source">line: 31</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>Q / Shift+Q | Move to next / previous block quote;</source>
+</segment>
+</unit>
+<unit id="6ec79cc9-7832-4b46-9521-cfd3078e29e3">
+<notes>
+<note appliesTo="source">line: 32</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>L / Shift+L | Move to next / previous list;</source>
+</segment>
+</unit>
+<unit id="e59b2f2a-bb81-454c-868e-188dc9248a8d">
+<notes>
+<note appliesTo="source">line: 33</note>
+<note appliesTo="source">prefix: * </note>
+</notes>
+<segment>
+<source>I / Shift+I | Move to next / previous list item.</source>
+</segment>
+</unit>
+<unit id="9d928386-7792-42d4-b7c0-44add59c46c6">
+<notes>
+<note appliesTo="source">line: 35</note>
+<note appliesTo="source">prefix: ### </note>
+</notes>
+<segment>
+<source>Elements List Dialog</source>
+</segment>
+</unit>
+<unit id="65fea965-2b3e-499b-b12d-0c21a942d3ab">
+<notes>
+<note appliesTo="source">line: 37</note>
+</notes>
+<segment>
+<source>Press NVDA+F7 while in browse mode to open the Elements List dialog. This allows you to inspect and jump directly to:</source>
+</segment>
+</unit>
+<unit id="161b9e38-3cfa-400b-af7b-56f12ccb6714">
+<notes>
+<note appliesTo="source">line: 38</note>
+</notes>
+<segment>
+<source>- Headings</source>
+</segment>
+</unit>
+<unit id="b0c4d32e-9685-4056-9b0b-753e92af056c">
+<notes>
+<note appliesTo="source">line: 39</note>
+</notes>
+<segment>
+<source>- Links</source>
+</segment>
+</unit>
+<unit id="78d2c8f8-a9b2-4a07-b6c1-6c4dc63a6400">
+<notes>
+<note appliesTo="source">line: 40</note>
+</notes>
+<segment>
+<source>- Block quotes</source>
+</segment>
+</unit>
+<unit id="7ff08d56-ff45-44a9-9e25-feee564449a9">
+<notes>
+<note appliesTo="source">line: 41</note>
+</notes>
+<segment>
+<source>- Lists</source>
+</segment>
+</unit>
+</file>
+</xliff>
