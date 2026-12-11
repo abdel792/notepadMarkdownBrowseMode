@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: nvdaaddons\n"
+"Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
+"POT-Creation-Date: 2026-08-25 09:50+0200\n"
+"PO-Revision-Date: 2026-12-08 18:40\n"
+"Last-Translator: \n"
+"Language-Team: Kurmanji (Kurdish)\n"
+"Language: kmr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: nvdaaddons\n"
+"X-Crowdin-Project-ID: 780748\n"
+"X-Crowdin-Language: kmr\n"
+"X-Crowdin-File: notepadMarkdownBrowseMode.pot\n"
+"X-Crowdin-File-ID: 659\n"
+
+#. Add-on summary/title, usually the user visible name of the add-on
+#. Translators: Summary/title for this add-on
+#. to be shown on installation and add-on information found in add-on store
+#: buildVars.py:20
+msgid "Notepad Markdown Browse Mode"
+msgstr "Moda Gerokê ya Markdown a Notepadê"
+
+#. Add-on description
+#. Translators: Long description to be shown for this add-on on add-on information from add-on store
+#: buildVars.py:23
+msgid "An NVDA screen reader add-on providing virtual buffer support and quick navigation for Markdown documents in Microsoft Notepad (IAccessible and UIA).\n"
+"Features:\n"
+"Quick navigation:\n"
+"H / Shift+H: Headings (levels 1 to 6)\n"
+"K / Shift+K: Links\n"
+"Q / Shift+Q: Block quotes\n"
+"L / Shift+L: Lists\n"
+"I / Shift+I: List items\n"
+"Elements List dialog (NVDA+F7) to inspect and jump to structural elements."
+msgstr "Pêvekek xwendevanê ekranê ya NVDA ku piştgiriya tampona virtual û navîgasyona bilez ji bo belgeyên Markdown di Microsoft Notepad (IAccessible û UIA) de peyda dike.\n"
+"Taybetmendî:\n"
+"Navîgasyona bilez:\n"
+"H / Shift+H: Sernav (astên 1 heta 6)\n"
+"K / Shift+K: Girêdan\n"
+"Q / Shift+Q: Gotinên astengkirî\n"
+"L / Shift+L: Lîste\n"
+"I / Shift+I: Lîsteya tiştan\n"
+"Diyaloga Lîsteya Hêmanan (NVDA+F7) ji bo vekolîn û bazdana hêmanên avahîsaziyê."
+
+#. Brief changelog for this version
+#. Translators: what's new content for the add-on version to be shown in the add-on store
+#: buildVars.py:36
+msgid "Added initial support for virtual buffer, quick navigation keys (H, K, Q, L, I) and Elements list dialog (NVDA+F7)"
+msgstr "Piştgiriya destpêkê ji bo tampona virtual, bişkokên navîgasyonê yên bilez (H, K, Q, L, I) û diyaloga lîsteya Hêmanan (NVDA+F7) hate zêdekirin"
+

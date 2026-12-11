@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: nvdaaddons\n"
+"Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
+"POT-Creation-Date: 2026-08-25 09:50+0200\n"
+"PO-Revision-Date: 2026-12-06 12:15\n"
+"Last-Translator: \n"
+"Language-Team: Vietnamese\n"
+"Language: vi_VN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Crowdin-Project: nvdaaddons\n"
+"X-Crowdin-Project-ID: 780748\n"
+"X-Crowdin-Language: vi\n"
+"X-Crowdin-File: notepadMarkdownBrowseMode.pot\n"
+"X-Crowdin-File-ID: 659\n"
+
+#. Add-on summary/title, usually the user visible name of the add-on
+#. Translators: Summary/title for this add-on
+#. to be shown on installation and add-on information found in add-on store
+#: buildVars.py:20
+msgid "Notepad Markdown Browse Mode"
+msgstr "Điều Hướng Notepad Markdown"
+
+#. Add-on description
+#. Translators: Long description to be shown for this add-on on add-on information from add-on store
+#: buildVars.py:23
+msgid "An NVDA screen reader add-on providing virtual buffer support and quick navigation for Markdown documents in Microsoft Notepad (IAccessible and UIA).\n"
+"Features:\n"
+"Quick navigation:\n"
+"H / Shift+H: Headings (levels 1 to 6)\n"
+"K / Shift+K: Links\n"
+"Q / Shift+Q: Block quotes\n"
+"L / Shift+L: Lists\n"
+"I / Shift+I: List items\n"
+"Elements List dialog (NVDA+F7) to inspect and jump to structural elements."
+msgstr "Một tiện ích bổ sung cho trình đọc màn hình NVDA cung cấp hỗ trợ bộ đệm ảo và điều hướng nhanh cho tài liệu Markdown trong Microsoft Notepad (IAccessible và UIA).\n"
+"Tính Năng:\n"
+"Điều hướng nhanh:\n"
+"H / Shift+H: Tiêu đề (cấp độ 1 đến 6)\n"
+"K / Shift+K: Liên kết\n"
+"Q / Shift+Q: Trích dẫn khối\n"
+"L / Shift+L: Danh sách\n"
+"I / Shift+I: Liệt kê các mục\n"
+"Mở hộp thoại Danh sách phần tử (NVDA+F7) để kiểm tra và chuyển đến các phần tử kết cấu."
+
+#. Brief changelog for this version
+#. Translators: what's new content for the add-on version to be shown in the add-on store
+#: buildVars.py:36
+msgid "Added initial support for virtual buffer, quick navigation keys (H, K, Q, L, I) and Elements list dialog (NVDA+F7)"
+msgstr "Đã thêm hỗ trợ ban đầu cho bộ đệm ảo, các phím điều hướng nhanh (H, K, Q, L, I) và hộp thoại danh sách phần tử (NVDA+F7)."
+

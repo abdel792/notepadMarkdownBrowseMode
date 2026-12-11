@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: nvdaaddons\n"
+"Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
+"POT-Creation-Date: 2026-08-25 09:50+0200\n"
+"PO-Revision-Date: 2026-08-27 06:02\n"
+"Last-Translator: \n"
+"Language-Team: Bosnian\n"
+"Language: bs_BA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Crowdin-Project: nvdaaddons\n"
+"X-Crowdin-Project-ID: 780748\n"
+"X-Crowdin-Language: bs\n"
+"X-Crowdin-File: notepadMarkdownBrowseMode.pot\n"
+"X-Crowdin-File-ID: 659\n"
+
+#. Add-on summary/title, usually the user visible name of the add-on
+#. Translators: Summary/title for this add-on
+#. to be shown on installation and add-on information found in add-on store
+#: buildVars.py:20
+msgid "Notepad Markdown Browse Mode"
+msgstr "Način pretraživanja u Notepad Markdownu"
+
+#. Add-on description
+#. Translators: Long description to be shown for this add-on on add-on information from add-on store
+#: buildVars.py:23
+msgid "An NVDA screen reader add-on providing virtual buffer support and quick navigation for Markdown documents in Microsoft Notepad (IAccessible and UIA).\n"
+"Features:\n"
+"Quick navigation:\n"
+"H / Shift+H: Headings (levels 1 to 6)\n"
+"K / Shift+K: Links\n"
+"Q / Shift+Q: Block quotes\n"
+"L / Shift+L: Lists\n"
+"I / Shift+I: List items\n"
+"Elements List dialog (NVDA+F7) to inspect and jump to structural elements."
+msgstr "NVDA dodatak koji pruža podršku za virtuelni međuspremnik i brzo kretanje za Markdown dokumente u Notepadu (IAccessible i UIA).\n\n"
+"Funkcije:\n"
+"Brzo kretanje:\n"
+"`H`/`Shift+H`: Naslovi (nivoi od 1 do 6)\n"
+"`K`/`Shift+K`: Poveznice\n"
+"`Q`/`Shift+Q`: Citati\n"
+"`L`/`Shift+L`: Popisi\n"
+"`I`/`Shift+I`: Stavke popisa\n\n"
+"Dijalog popisa elemenata (`NVDA+F7`) za pregled i prelazak na strukturne elemente."
+
+#. Brief changelog for this version
+#. Translators: what's new content for the add-on version to be shown in the add-on store
+#: buildVars.py:36
+msgid "Added initial support for virtual buffer, quick navigation keys (H, K, Q, L, I) and Elements list dialog (NVDA+F7)"
+msgstr "Dodana je početna podrška za virtuelni međuspremnik, tastere za brzo kretanje (`H`, `K`, `Q`, `L`, `I`) i dijalog popisa elemenata (`NVDA+F7`)"
+
