@@ -1,6 +1,6 @@
-# Notepad Markdown Browse Mode
+# Notepad Markdown Tarama Kipi
 
-Microsoft Notepadda düzenlenen Markdown belgeleri içinde standart göz atma modunu (sanal arabellek) ve hızlı gezinmeyi etkinleştiren NVDA ekran okuyucu eklentisi.
+Microsoft Notepadda düzenlenen Markdown belgeleri içinde standart Tarama Kipini (sanal arabellek) ve hızlı dolaşımı etkinleştiren NVDA ekran okuyucu eklentisi.
 
 ## Uyumluluk
 
@@ -10,7 +10,7 @@ Microsoft Notepadda düzenlenen Markdown belgeleri içinde standart göz atma mo
 ## Modern Notepad İçin Ön Koşul (Windows 11)
 
 Yerleşik Markdown desteğine sahip güncel Windows 11 Notepad derlemelerini çalıştıran kullanıcılar için:
-Göz atma modu komutlarının düzgün çalışması için görünüm modunu Syntax olarak ayarlamanız gerekir.
+Tarama Kipi komutlarının düzgün çalışması için görünüm kipini Syntax olarak ayarlamanız gerekir.
 
 1. .md uzantılı bir belge açın (Markdown menü seçeneği yalnızca `.md` dosyası açıkken görünür).
 2. Menü çubuğuna gidin: View > Markdown.
@@ -18,14 +18,14 @@ Göz atma modu komutlarının düzgün çalışması için görünüm modunu Syn
 
 ### Önemli
 
-Güncel Windows 11 Notepad derlemelerinde, Notepad biçimlendirilmiş görünümde veya standart ham metin görünümünde kalırsa göz atma modu öğeleri ayrıştırılamaz veya gezinilemez.
+Güncel Windows 11 Notepad derlemelerinde, Notepad biçimlendirilmiş görünümde veya standart ham metin görünümünde kalırsa Tarama kipi öğeleri ayrıştırılamaz veya dolaşılamaz.
 
-## Özellikler ve Gezinme Kısayolları
+## Özellikler ve Dolaşım Kısayolları
 
-Göz atma modu etkinleştirildiğinde, tek tuşla hızlı gezinmeyi kullanarak belgeyle etkileşim kurabilirsiniz:
+Tarama Kipi etkinleştirildiğinde, tek tuşla hızlı Dolaşımı kullanarak belgeyle etkileşim kurabilirsiniz:
 
 * H / Shift+H | Sonraki / önceki başlığa git (herhangi bir düzey);
-* 1 ila 6 / Shift+1 ila 6 | Belirtilen düzeydeki sonraki / önceki başlığa git (1 ile 6 arası);
+* 1 ila 6 / Shift+1 ila 6 | Belirtilen seviyedeki sonraki / önceki başlığa git (1 ile 6 arası);
 * K / Shift+K | Sonraki / önceki bağlantıya git;
 * Q / Shift+Q | Sonraki / önceki blok alıntıya git;
 * L / Shift+L | Sonraki / önceki listeye git;
@@ -33,7 +33,7 @@ Göz atma modu etkinleştirildiğinde, tek tuşla hızlı gezinmeyi kullanarak b
 
 ### Öğeler Listesi İletişim Kutusu
 
-Göz atma modundayken Öğeler Listesi iletişim kutusunu açmak için NVDA+F7 tuşlarına basın. Bu, şu öğeleri incelemenize ve doğrudan bunlara atlamanıza olanak tanır:
+Tarama Kipindeyken Öğeler Listesi iletişim kutusunu açmak için NVDA+F7 tuşlarına basın. Bu, şu öğeleri incelemenize ve doğrudan bunlara atlamanıza olanak tanır:
 - Başlıklar
 - Bağlantılar
 - Blok alıntılar
