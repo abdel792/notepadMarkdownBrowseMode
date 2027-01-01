@@ -1,4 +1,4 @@
-# Notepad Markdown Browse Mode
+# Moda Gerokê ya Markdown a Notepadê
 
 Pêvekek ji bo xwînerê ekranê yê NVDA ku moda gerîna standard (bafferê virtual) û gerîna lez di nava belgeyên Markdown ên ku di Microsoft Notepad de tên sererastkirin çalak dike.
 
@@ -27,7 +27,7 @@ Dema moda gerînê çalak be, hûn dikarin bi bikaranîna gerîna lez a yek-biş
 * H / Shift+H | Biçe sernavê din / berê (her astek);
 * 1 heta 6 / Shift+1 heta 6 | Biçe sernavê din / berê li asta diyarkirî (1 heta 6);
 * K / Shift+K | Biçe girêdana din / berê;
-* Q / Shift+Q | Biçe jêderka blokê ya din / berê;
+* Q / Shift+Q | Biçe jêgirtina blokê ya din / berê;
 * L / Shift+L | Biçe lîsteya din / berê;
 * I / Shift+I | Biçe hêmana lîsteyê ya din / berê.
 
@@ -36,5 +36,5 @@ Dema moda gerînê çalak be, hûn dikarin bi bikaranîna gerîna lez a yek-biş
 Dema di moda gerînê de bin NVDA+F7 bitikînin da ku dîaloga Lîsteya Hêmanan vebe. Ev dihêle ku hûn vekolin û rasterast biçin ser:
 - Sernavan
 - Girêdanan
-- Jêderkên blokê
+- Jêgirtinên blokê
 - Lîsteyan

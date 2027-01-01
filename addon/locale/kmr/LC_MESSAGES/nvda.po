@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
 "POT-Creation-Date: 2026-12-12 02:52+0000\n"
-"PO-Revision-Date: 2026-12-14 18:41\n"
+"PO-Revision-Date: 2027-01-01 16:22\n"
 "Last-Translator: \n"
 "Language-Team: Kurmanji (Kurdish)\n"
 "Language: kmr_TR\n"
@@ -41,10 +41,10 @@ msgstr "Pêvekek xwendevanê ekranê ya NVDA ku piştgiriya tampona virtual û n
 "Navîgasyona bilez:\n"
 "H / Shift+H: Sernav (astên 1 heta 6)\n"
 "K / Shift+K: Girêdan\n"
-"Q / Shift+Q: Gotinên astengkirî\n"
+"Q / Shift+Q: Jêgirtinên blokê\n"
 "L / Shift+L: Lîste\n"
-"I / Shift+I: Lîsteya tiştan\n"
-"Diyaloga Lîsteya Hêmanan (NVDA+F7) ji bo vekolîn û bazdana hêmanên avahîsaziyê."
+"I / Shift+I: Hêmanên lîsteyê\n"
+"Diyaloga Lîsteya Hêmanan (NVDA+F7) ji bo vekolîn û çûna ser hêmanên avahîsaziyê."
 
 #. Brief changelog for this version
 #. Translators: what's new content for the add-on version to be shown in the add-on store
